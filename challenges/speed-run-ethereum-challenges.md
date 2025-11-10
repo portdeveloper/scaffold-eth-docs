@@ -1,4 +1,4 @@
-# 🏃‍♀️     Speed Run Ethereum Challenges
+# 🏃‍♀️     Speedrun Ethereum Challenges
 
 Once you sign up to [SpeedRunEthereum](https://speedrunethereum.com/) with your wallet, you'll have a [builder profile](https://speedrunethereum.com/builders) to which you can submit your projects to.
 

@@ -35,10 +35,10 @@
   * [🗃 Blocknative](toolkit/infrastructure/blocknative.md)
   * [⚖️ L2 / Sidechain Services](toolkit/infrastructure/l2-sidechain-services.md)
 
-## SpeedRunEthereum  <a href="#challenges" id="challenges"></a>
+## Speedrun Ethereum  <a href="#challenges" id="challenges"></a>
 
 * [🧙‍♂️     About the Speed Run](challenges/about-these-challenges.md)
-* [🏃‍♀️     Speed Run Ethereum Challenges](challenges/speed-run-ethereum-challenges.md)
+* [🏃‍♀️     Speedrun Ethereum Challenges](challenges/speed-run-ethereum-challenges.md)
 
 ## Example Branches <a href="#examples-branches" id="examples-branches"></a>
 
